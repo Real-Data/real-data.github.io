@@ -1,0 +1,28 @@
+---
+title: "Finance reporting with Power BI"
+excerpt: "An end-to-end financial reporting solution built using Microsoft Dynamics 365 Business Central demo data."
+permalink: /portfolio/portfolio-1
+wide_content: true
+preview_image: "/images/finance_dashboard.png"
+preview_image_alt: "Preview of the Power BI financial reporting dashboard"
+share: false
+report_url: "https://app.powerbi.com/view?r=eyJrIjoiZWJiZjc3NDYtNzk5My00NTAzLTk5NjYtYWE1OTEwOTdlM2U3IiwidCI6ImI5YzA5MWJjLTQ5MmQtNDgyZi04ZDFkLTk2NDFkNzQ2ZWVkZSIsImMiOjl9"
+---
+
+{{ page.excerpt | markdownify }}
+
+<iframe
+  class="power-bi-report"
+  title="{{ page.title }}"
+  width="600"
+  height="373.5"
+  src="{{ page.report_url }}"
+  allowfullscreen>
+</iframe>
+<p class="small"><a href="{{ page.report_url }}" target="_blank" rel="noopener">Open report in new tab</a></p>
+
+<h2>Challenges and solutions</h2>
+<p>During development, I identified unusually high profit margins caused by €2.19 million in inventory adjustments. By investigating the underlying transactions in Business Central, I was able to identify the source of the discrepancy and implement adjusted profitability measures while preserving the original accounting balances.</p>
+
+<h2>Technologies used</h2>
+<p>Microsoft Power BI, Power Query, DAX, Dynamics 365 Business Central REST API and dimensional modelling.</p>

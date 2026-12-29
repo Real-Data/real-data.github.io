@@ -34,6 +34,21 @@
   }
 }
 
+.page--wide-content {
+  @include breakpoint($large) {
+    padding-right: 0;
+  }
+}
+
+.page__content .power-bi-report {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 373.5;
+  border: 0;
+  margin-bottom: 0.5rem;
+}
+
 .page__title {
   margin-top: 0;
   line-height: 1;

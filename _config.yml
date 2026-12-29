@@ -81,9 +81,9 @@ analytics:
 # Site Author
 author:
   name             : "Martijn van Laar"
-  avatar           : "my face.jpeg"
-  bio              : "Data Analist"
-  location         : "Nijmegen, Nederland"
+  avatar           : "foto.png"
+  bio              : "Business Intelligence Professional"
+  location         : "Tallinn, Estonia"
   employer         :
   pubmed           : 
   email            :
@@ -95,7 +95,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "real-data"
+  github           :
   google_plus      :
   keybase          :
   instagram        :
